@@ -1,0 +1,57 @@
+```scss
+body {
+    background-color: lightblue;
+    font-family: Arial;
+}
+
+.card {
+    width: 350px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: white;
+    border: 2px solid red;
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px gray;
+    text-align: center;
+}
+
+.card img {
+    width: 180px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: red;
+}
+
+.description {
+    color: black;
+}
+
+.ability {
+    color: red;
+    font-weight: bold;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    background-color: red;
+    color: white;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkred;
+}
+
+.comment {
+    font-style: italic;
+}
+
+.multi {
+    text-align: left;
+}
+```
